@@ -1,4 +1,2 @@
 fdgjhfdgjfgjfdgdfghdsfhd
-fgjgffhdfhdgf dfghsh
-jsonfgjddrfhgsdfh
-j
+print()
